@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">QSlider</string>
+
+    <!-- Status -->
+    <string name="slider_enabled">Slider activado</string>
+    <string name="slider_disabled">Slider desactivado</string>
+
+    <!-- Bar labels -->
+    <string name="left_bar_label">L</string>
+    <string name="right_bar_label">R</string>
+
+    <!-- Checkboxes -->
+    <string name="double_width">Doble ancho</string>
+    <string name="volume_hud">Volumen HUD</string>
+    <string name="brightness_hud">Brillo HUD</string>
+    <string name="system_volume_ui">Sys. Volume UI</string>
+    <string name="exponential_brightness">Brillo exponencial</string>
+
+    <!-- Buttons and dialog titles -->
+    <string name="brightness_range_title">Rango de brillo</string>
+    <string name="brightness_range_button">Rango brillo (0–%1$d)</string>
+    <string name="feedback_style_title">Estilo de feedback</string>
+    <string name="feedback_style_button_circle">Estilo de feedback (Círculo)</string>
+    <string name="feedback_style_button_rectangle">Estilo de feedback (Rectángulo)</string>
+    <string name="feedback_position">Posición feedback</string>
+    <string name="btn_permissions">Permisos de la app</string>
+    <string name="turn_on_slider_first">Enciende el slider primero</string>
+    <string name="position_percent">%d%%</string>
+    <string name="brightness_range_help">Si al aumentar el brillo al máximo desde el control deslizante no llega al máximo de brillo de la pantalla, intente cambiar el rango. Esto varía según el dispositivo.</string>
+
+    <!-- Dialogs - brightness range options -->
+    <string-array name="brightness_range_options">
+        <item>0–255</item>
+        <item>0–1023</item>
+        <item>0–2047</item>
+        <item>0–3999</item>
+    </string-array>
+
+    <!-- Dialogs - feedback style options -->
+    <string-array name="feedback_style_options">
+        <item>Círculo (solo número)</item>
+        <item>Rectángulo (con texto)</item>
+    </string-array>
+
+    <!-- Permissions screen -->
+    <string name="overlay_explanation">Permiso necesario para mostrar el slider sobre otras apps.</string>
+    <string name="grant_overlay_permission">Conceder permiso de superposición</string>
+    <string name="write_settings_explanation">Permiso necesario para ajustar el brillo desde sliders.</string>
+    <string name="grant_write_settings_permission">Conceder permiso de ajustes</string>
+    <string name="battery_optimization">Optimización de batería</string>
+    <string name="battery_optimization_description">Si el sistema mata el servicio de los sliders, prueba deshabilitando la optimización de batería para esta app.</string>
+    <string name="continue_permissions">Continuar</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">QSlider Overlay</string>
+    <string name="notification_channel_description">Notificación para mantener el overlay activo</string>
+    <string name="notification_title">@string/app_name</string>
+    <string name="notification_text">Barras de overlay activas</string>
+
+    <!-- HUD feedback labels -->
+    <string name="feedback_brightness">Brillo</string>
+    <string name="feedback_volume">Volumen</string>
+
+    <!-- Info / About dialog -->
+    <string name="info_button_content_description">Información</string>
+    <string name="info_dialog_title">Acerca de QSlider</string>
+    <string name="info_dialog_body">QSlider es software libre distribuido bajo la licencia GNU General Public License v3.0 (GPL-3.0 o posterior).\n\nEsto significa que eres libre de usar, estudiar, modificar y redistribuir esta aplicación, siempre que cualquier versión derivada se publique bajo la misma licencia y con el código fuente disponible.\n\nNo se ofrece ninguna garantía. Consulta el texto completo de la licencia para más detalles.</string>
+    <string name="info_dialog_source_code">Source code</string>
+    <string name="info_dialog_ok">Aceptar</string>
+
+    <!-- Info dialog license phrase -->
+    <string name="info_dialog_license_phrase">GNU General Public License v3.0 (GPL-3.0 o posterior)</string>
+
+</resources>

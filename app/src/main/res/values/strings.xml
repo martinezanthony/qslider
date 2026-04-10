@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="en">
+
+    <string name="app_name">QSlider</string>
+
+    <!-- Status -->
+    <string name="slider_enabled">Slider enabled</string>
+    <string name="slider_disabled">Slider disabled</string>
+
+    <!-- Bar labels -->
+    <string name="left_bar_label">L</string>
+    <string name="right_bar_label">R</string>
+
+    <!-- Checkboxes -->
+    <string name="double_width">Double width</string>
+    <string name="volume_hud">Volume HUD</string>
+    <string name="brightness_hud">Brightness HUD</string>
+    <string name="system_volume_ui">Sys. Volume UI</string>
+    <string name="exponential_brightness">Exponential brightness</string>
+
+    <!-- Buttons and dialog titles -->
+    <string name="brightness_range_title">Brightness range</string>
+    <string name="brightness_range_button">Brightness range (0–%1$d)</string>
+    <string name="feedback_style_title">Feedback style</string>
+    <string name="feedback_style_button_circle">Feedback style (Circle)</string>
+    <string name="feedback_style_button_rectangle">Feedback style (Rectangle)</string>
+    <string name="feedback_position">Feedback position</string>
+    <string name="btn_permissions">App permissions</string>
+    <string name="turn_on_slider_first">Turn on the slider first</string>
+    <string name="position_percent">%d%%</string>
+    <string name="brightness_range_help">If increasing brightness to the maximum from the slider does not reach the screen’s maximum brightness, try changing the range. This varies by device.</string>
+
+    <!-- Dialogs - brightness range options -->
+    <string-array name="brightness_range_options">
+        <item>0–255</item>
+        <item>0–1023</item>
+        <item>0–2047</item>
+        <item>0–3999</item>
+    </string-array>
+
+    <!-- Dialogs - feedback style options -->
+    <string-array name="feedback_style_options">
+        <item>Circle (number only)</item>
+        <item>Rectangle (with text)</item>
+    </string-array>
+
+    <!-- Permissions screen -->
+    <string name="overlay_explanation">Permission required to show the slider over other apps.</string>
+    <string name="grant_overlay_permission">Grant overlay permission</string>
+    <string name="write_settings_explanation">Permission required to adjust brightness from sliders.</string>
+    <string name="grant_write_settings_permission">Grant settings permission</string>
+    <string name="battery_optimization">Battery optimization</string>
+    <string name="battery_optimization_description">If the system kills the slider service, try disabling battery optimization for this app.</string>
+    <string name="continue_permissions">Continue</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">QSlider Overlay</string>
+    <string name="notification_channel_description">Notification to keep the overlay active</string>
+    <string name="notification_title">@string/app_name</string>
+    <string name="notification_text">Overlay bars active</string>
+
+    <!-- HUD feedback labels -->
+    <string name="feedback_brightness">Brightness</string>
+    <string name="feedback_volume">Volume</string>
+
+    <!-- Info / About dialog -->
+    <string name="info_button_content_description">Information</string>
+    <string name="info_dialog_title">About QSlider</string>
+    <string name="info_dialog_body">QSlider is free software distributed under the GNU General Public License v3.0 (GPL-3.0 or later).\n\nYou are free to use, study, modify, and redistribute this application, provided that any derived version is released under the same license and with its source code available.\n\nThis software is provided without any warranty. See the full license text for details.</string>
+    <string name="info_dialog_source_code">Source code</string>
+    <string name="info_dialog_ok">OK</string>
+
+    <!-- Info dialog URLs -->
+    <string name="url_license" translatable="false">https://github.com/martinezanthony/qslider/blob/main/LICENSE</string>
+    <string name="url_source_code" translatable="false">https://github.com/martinezanthony/qslider</string>
+
+    <!-- Info dialog license phrase -->
+    <string name="info_dialog_license_phrase">GNU General Public License v3.0 (GPL-3.0 or later)</string>
+
+</resources>
